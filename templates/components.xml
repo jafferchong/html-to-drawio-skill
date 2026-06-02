@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- =========================================================
+     draw.io 常用组件代码片段库
+     使用方法：复制需要的片段，修改 id/x/y/width/value 即可
+     注意：所有id必须全局唯一！
+     ========================================================= -->
+
+<!-- ===== 1. 背景白板 ===== -->
+<mxCell id="[ID]_bg" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#e0e0e0;shadow=1;arcSize=3;" vertex="1" parent="1">
+  <mxGeometry x="10" y="10" width="[W-20]" height="[H-20]" as="geometry" />
+</mxCell>
+
+
+<!-- ===== 2. 标题区（带副标题） ===== -->
+<mxCell id="[ID]_title_bg" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=[HEADER_BG];strokeColor=[BORDER];" vertex="1" parent="1">
+  <mxGeometry x="20" y="20" width="[W-40]" height="[TITLE_H]" as="geometry" />
+</mxCell>
+<mxCell id="[ID]_title_main" value="&lt;b style='font-size:[TITLE_SIZE]px;color:[TITLE_COLOR];'&gt;[主标题文字]&lt;/b&gt;&lt;br&gt;&lt;font color='[SUB_COLOR]' size='1'&gt;[副标题文字]&lt;/font&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=15;spacingTop=8;" vertex="1" parent="1">
+  <mxGeometry x="35" y="25" width="[TITLE_W]" height="[TITLE_H-8]" as="geometry" />
+</mxCell>
+<mxCell id="[ID]_title_right" value="&lt;font color='[META_COLOR]' size='1'&gt;[右下角信息]&lt;/font&gt;" style="text;html=1;align=right;verticalAlign=middle;" vertex="1" parent="1">
+  <mxGeometry x="[RIGHT_X]" y="[Y]" width="[RIGHT_W]" height="20" as="geometry" />
+</mxCell>
+
+
+<!-- ===== 3. 分栏区域背景 ===== -->
+<mxCell id="[ID]_col_bg" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=[COL_BG];strokeColor=[COL_BORDER];arcSize=2;dashed=1;" vertex="1" parent="1">
+  <mxGeometry x="[X]" y="[Y]" width="[W]" height="[H]" as="geometry" />
+</mxCell>
+<mxCell id="[ID]_col_title" value="&lt;font color='[COL_TITLE_COLOR]'&gt;&lt;b&gt;[分栏标题]&lt;/b&gt;&lt;/font&gt;" style="text;html=1;align=left;fontSize=[COL_TITLE_SIZE];" vertex="1" parent="1">
+  <mxGeometry x="[X+10]" y="[Y+6]" width="[W-20]" height="20" as="geometry" />
+</mxCell>
+
+
+<!-- ===== 4. 内容卡片（圆角矩形） ===== -->
+<mxCell id="[ID]_card" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=[CARD_BG];strokeColor=[CARD_BORDER];arcSize=3;strokeWidth=[SW];strokeColor=[ACCENT];" vertex="1" parent="1">
+  <mxGeometry x="[X]" y="[Y]" width="[W]" height="[H]" as="geometry" />
+</mxCell>
+<mxCell id="[ID]_card_title" value="[ICON] &lt;b&gt;[卡片标题]&lt;/b&gt;&lt;font size='1' color='[TAG_COLOR]'&gt;&amp;nbsp;[标签文字]&lt;/font&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=12;spacingTop=8;" vertex="1" parent="1">
+  <mxGeometry x="[X+8]" y="[Y+4]" width="[W-16]" height="24" as="geometry" />
+</mxCell>
+<mxCell id="[ID]_card_body" value="[卡片正文描述内容]" style="text;html=1;align=left;verticalAlign=top;spacingLeft=12;spacingTop=4;fontSize=11;color=[BODY_TEXT];" vertex="1" parent="1">
+  <mxGeometry x="[X+8]" y="[Y+30]" width="[W-16]" height="[H-36]" as="geometry" />
+</mxCell>
+
+
+<!-- ===== 5. 小标签/徽章（用于卡片内） ===== -->
+<mxCell id="[ID]_tag_a" value="[标签A文字]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=[TAG_A_BG];strokeColor=[TAG_A_BORDER];fontSize=10;fontColor=[TAG_A_TEXT];fontStyle=1;" vertex="1" parent="1">
+  <mxGeometry x="[X]" y="[Y]" width="[W]" height="24" as="geometry" />
+</mxCell>
+<mxCell id="[ID]_tag_b" value="[标签B文字]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=[TAG_B_BG];strokeColor=[TAG_B_BORDER];fontSize=10;fontColor=[TAG_B_TEXT];fontStyle=1;" vertex="1" parent="1">
+  <mxGeometry x="[X+W+GAP]" y="[Y]" width="[W]" height="24" as="geometry" />
+</mxCell>
+
+
+<!-- ===== 6. 箭头/指示器（文本式） ===== -->
+<mxCell id="[ID]_arrow_text" value="[→|↓|←|↑]" style="text;html=1;fontSize=[ARROW_SIZE];color=[ARROW_COLOR];align=center;" vertex="1" parent="1">
+  <mxGeometry x="[X]" y="[Y]" width="[W]" height="[H]" as="geometry" />
+</mxCell>
+
+
+<!-- ===== 7. 连线箭头（正式边） ===== -->
+<mxCell id="[ID]_line" style="edgeStyle=orthogonalEdgeStyle;strokeColor=[LINE_COLOR];endArrow=classic;endFill=1;strokeWidth=[LW];dashed=[DASHED];exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" source="[SOURCE_ID]" target="[TARGET_ID]" parent="1">
+  <mxGeometry relative="1" as="geometry" />
+</mxCell>
+
+
+<!-- ===== 8. 流程步骤框（横向） ===== -->
+<mxCell id="[ID]_step" value="&lt;b&gt;[步骤N]&lt;/b&gt;&lt;br&gt;&lt;font size='1' color='[STEP_DESC_COLOR]'&gt;[步骤描述]&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=[STEP_BG];strokeColor=[STEP_BORDER];fontSize=11;fontColor=[STEP_TEXT];align=center;" vertex="1" parent="1">
+  <mxGeometry x="[X]" y="[Y]" width="[W]" height="[H]" as="geometry" />
+</mxCell>
+
+
+<!-- ===== 9. 对比卡片（左右对比） ===== -->
+<!-- 左侧对比项 -->
+<mxCell id="[ID]_compare_left" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=[LEFT_BG];strokeColor=[LEFT_BORDER];arcSize=3;" vertex="1" parent="1">
+  <mxGeometry x="[X]" y="[Y]" width="[HW]" height="[H]" as="geometry" />
+</mxCell>
+<mxCell id="[ID]_compare_left_t" value="&lt;b&gt;[左侧标题]&lt;/b&gt;" style="text;html=1;align=center;fontSize=13;fontColor=[LEFT_TITLE];verticalAlign=middle;" vertex="1" parent="1">
+  <mxGeometry x="[X]" y="[Y]" width="[HW]" height="30" as="geometry" />
+</mxCell>
+<mxCell id="[ID]_compare_left_b" value="[左侧内容列表&lt;br&gt;- 要点1&lt;br&gt;- 要点2]" style="text;html=1;align=left;verticalAlign=top;spacingLeft=12;fontSize=10;color=[LEFT_BODY];" vertex="1" parent="1">
+  <mxGeometry x="[X+4]" y="[Y+34]" width="[HW-8]" height="[H-38]" as="geometry" />
+</mxCell>
+
+<!-- 右侧对比项 -->
+<mxCell id="[ID]_compare_right" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=[RIGHT_BG];strokeColor=[RIGHT_BORDER];arcSize=3;" vertex="1" parent="1">
+  <mxGeometry x="[X+HW+GAP]" y="[Y]" width="[HW]" height="[H]" as="geometry" />
+</mxCell>
+<mxCell id="[ID]_compare_right_t" value="&lt;b&gt;[右侧标题]&lt;/b&gt;" style="text;html=1;align=center;fontSize=13;fontColor=[RIGHT_TITLE];verticalAlign=middle;" vertex="1" parent="1">
+  <mxGeometry x="[X+HW+GAP]" y="[Y]" width="[HW]" height="30" as="geometry" />
+</mxCell>
+<mxCell id="[ID]_compare_right_b" value="[右侧内容列表&lt;br&gt;- 要点1&lt;br&gt;- 要点2]" style="text;html=1;align=left;verticalAlign=top;spacingLeft=12;fontSize=10;color=[RIGHT_BODY];" vertex="1" parent="1">
+  <mxGeometry x="[X+HW+GAP+4]" y="[Y+34]" width="[HW-8]" height="[H-38]" as="geometry" />
+</mxCell>
+
+
+<!-- ===== 10. 底部信息栏 ===== -->
+<mxCell id="[ID]_footer_bg" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=[FOOTER_BG];strokeColor=[FOOTER_BORDER];" vertex="1" parent="1">
+  <mxGeometry x="20" y="[BOTTOM_Y]" width="[W-40]" height="[FOOTER_H]" as="geometry" />
+</mxCell>
+<mxCell id="[ID]_footer_text" value="&lt;font color='[FOOTER_TEXT_COLOR]' size='1'&gt;[底部说明文字]&lt;/font&gt;" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=15;fontSize=10;" vertex="1" parent="1">
+  <mxGeometry x="30" y="[BOTTOM_Y+2]" width="[W-60]" height="[FOOTER_H-4]" as="geometry" />
+</mxCell>
+
+
+<!-- =========================================================
+     配色预设（浅色商务风格 - 推荐）
+     =========================================================
+     
+     主色系:
+       TITLE_COLOR    = #1565c0 (蓝)
+       ACCENT         = #e64a19 (红橙强调)
+       ACCENT_GREEN   = #2e7d32 (绿色强调)
+     
+     背景色:
+       WHITE          = #ffffff
+       BG_LIGHT       = #f5f7fa
+       CARD_BG        = #fafafa
+       
+     文字色:
+       TEXT_DARK      = #37474f (正文)
+       TEXT_MID       = #546e7a (次要)
+       TEXT_LIGHT     = #90a4ae (辅助)
+       
+     边框色:
+       BORDER         = #e0e0e0 / #e2e6eb / #e8eaf0
+       
+     标签色(旧系统/红色系):
+       TAG_A_BG       = #ffebee
+       TAG_A_BORDER   = #ef9a9a
+       TAG_A_TEXT     = #c62828
+       
+     标签色(新系统/蓝色系):
+       TAG_B_BG       = #e3f2fd
+       TAG_B_BORDER   = #90caf9
+       TAG_B_TEXT     = #1565c0
+
+     ========================================================= -->

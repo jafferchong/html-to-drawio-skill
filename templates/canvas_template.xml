@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" modified="[TIMESTAMP]" agent="WorkBuddy" version="21.0.0" type="device">
+  <diagram name="[DIAGRAM_NAME]" id="[DIAGRAM_ID]">
+    <mxGraphModel dx="[CANVAS_WIDTH]" dy="[CANVAS_HEIGHT]" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="[PAGE_WIDTH]" pageHeight="[PAGE_HEIGHT]" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        
+        <!-- ===== 在此下方添加所有图形元素 ===== -->
+        
+        <!-- 示例：标题 -->
+        <!--
+        <mxCell id="title" value="&lt;b&gt;图表标题&lt;/b&gt;" 
+          style="text;html=1;align=center;fontSize=18;fontColor=#1565c0;" 
+          vertex="1" parent="1">
+          <mxGeometry x="[X]" y="[Y]" width="[W]" height="[H]" as="geometry" />
+        </mxCell>
+        -->
+        
+        <!-- ===== 在此上方添加所有图形元素 ===== -->
+        
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
+
+<!--
+===========================================
+使用说明：
+===========================================
+
+替换变量（全部搜索替换）：
+- [TIMESTAMP]     → 当前时间 ISO格式，如 "2026-04-10T08:00:00.000Z"
+- [DIAGRAM_NAME]  → 图表名称，如 "业务流程图"
+- [DIAGRAM_ID]    → 唯一ID，如 "flow-diagram"（仅小写字母+连字符）
+- [CANVAS_WIDTH]  → 画布宽度，如 1280
+- [CANVAS_HEIGHT] → 画布高度，如 720
+- [PAGE_WIDTH]    → 页面宽度，通常同CANVAS_WIDTH或略小，如 1260
+- [PAGE_HEIGHT]   → 页面高度，通常同CANVAS_HEIGHT或略小，如 700
+
+常用尺寸预设：
+
+PPT 16:9 标准页:
+  CANVAS = 1280×720, PAGE = 1260×700
+
+PPT 4:3 传统页:
+  CANVAS = 960×720, PAGE = 960×720
+
+宽幅架构图:
+  CANVAS = 1600×900, PAGE = 1580×880
+
+纵向流程图:
+  CANVAS = 1200×1600, PAGE = 1180×1580
+
+===========================================
+-->
